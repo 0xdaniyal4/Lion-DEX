@@ -1,0 +1,8 @@
+{
+  "name": "Lion DEX",
+  "description": "The King of DeFi - Premium decentralized exchange on Arc Testnet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
